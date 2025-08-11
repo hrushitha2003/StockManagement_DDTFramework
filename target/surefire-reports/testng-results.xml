@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[no of row count6]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002502 --- Supplier-00000002502]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002503 --- Supplier-00000002503]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002504 --- Supplier-00000002504]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002505 --- Supplier-00000002505]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002506 --- Supplier-00000002506]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002507 --- Supplier-00000002507]]>
+    </line>
+    <line>
+      <![CDATA[no of rows in customer sheet7]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001701 --- Customer-00000001701]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001702 --- Customer-00000001702]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001703 --- Customer-00000001703]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001704 --- Customer-00000001704]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001705 --- Customer-00000001705]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001706 --- Customer-00000001706]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000001707 --- Customer-00000001707]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-11T12:24:57 IST" name="Surefire suite" finished-at="2025-08-11T12:27:22 IST" duration-ms="144361">
+    <groups>
+    </groups>
+    <test started-at="2025-08-11T12:24:57 IST" name="Surefire test" finished-at="2025-08-11T12:27:22 IST" duration-ms="144361">
+      <class name="driverFatory.AppTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:24:58 IST" name="setUp" finished-at="2025-08-11T12:25:06 IST" duration-ms="8582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySupplier()[pri:0, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:25:06 IST" name="verifySupplier" finished-at="2025-08-11T12:26:08 IST" duration-ms="61882" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[no of row count6]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002502 --- Supplier-00000002502]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002503 --- Supplier-00000002503]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002504 --- Supplier-00000002504]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002505 --- Supplier-00000002505]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002506 --- Supplier-00000002506]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002507 --- Supplier-00000002507]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifySupplier -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:26:08 IST" name="tearDown" finished-at="2025-08-11T12:26:09 IST" duration-ms="1396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:26:09 IST" name="setUp" finished-at="2025-08-11T12:26:15 IST" duration-ms="5772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateCustomer()[pri:1, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:26:15 IST" name="validateCustomer" finished-at="2025-08-11T12:27:21 IST" duration-ms="65611" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[no of rows in customer sheet7]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001701 --- Customer-00000001701]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001702 --- Customer-00000001702]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001703 --- Customer-00000001703]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001704 --- Customer-00000001704]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001705 --- Customer-00000001705]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001706 --- Customer-00000001706]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000001707 --- Customer-00000001707]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validateCustomer -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFatory.AppTest@1534f01b]" started-at="2025-08-11T12:27:21 IST" name="tearDown" finished-at="2025-08-11T12:27:22 IST" duration-ms="1037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- driverFatory.AppTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
